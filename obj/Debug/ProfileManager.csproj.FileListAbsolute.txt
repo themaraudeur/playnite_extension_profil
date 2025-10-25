@@ -1,0 +1,7 @@
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManager.csprojAssemblyReference.cache
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\App.baml
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManager_MarkupCompile.cache
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManagerSettingsView.baml
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManagerSettingsView.g.cs
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManager.g.resources
+C:\Users\themaraudeur77\AppData\Local\Playnite\Extensions\ProfileManager\ProfileManager\obj\Debug\ProfileManager.csproj.CoreCompileInputs.cache
